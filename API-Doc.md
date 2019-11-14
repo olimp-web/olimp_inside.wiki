@@ -21,6 +21,6 @@ Root API url: `http://inside.olimp-union.com/api/`
 * 404: `{'error': "Mac address not found"}`
 
 ### 3. Visits List
-**Url**: `visits/input_by_mac_addr/`  
+**Url**: `visits/`  
 **Description**: Список посещений  
 **Method**: Get
