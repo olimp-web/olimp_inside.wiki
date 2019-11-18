@@ -27,6 +27,6 @@ Root API url: `http://inside.olimp-union.com/api/`
 
 ### 4. Visit Filter
 **Url**: `visits/`
-**Description**: `Фильтрация пользователей по дате и пользователю`
+**Description**: Фильтрация пользователей по дате и пользователю
 **Method**: GET
 **Request Data**: `?user=test@olimp.com&date_from=2019-11-15&date_to=2019-11-17`
